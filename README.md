@@ -71,7 +71,7 @@ For complete licensing terms, see [LICENSE.md](LICENSE.md).
 **Developed by Avarwand Software**
 
 **Initial Release:** May 2026 <br> 
-**Latest Update:** November 2026 (v1.5.2.1)
+**Latest Update:** November 2026 (v1.5.3.1)
 
 
 
