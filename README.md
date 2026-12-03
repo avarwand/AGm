@@ -65,24 +65,37 @@ AGm can be useful for:
 * Avoiding failed pushes caused by very large files
 * General software development and maintenance tasks
 
-## Freeware
+---
 
-AGm is released as **freeware** by **Avarwand Software**.
+## License
 
-You may use AGm free of charge for personal and commercial purposes. Redistribution is permitted under the terms of the included EULA.
+AGm is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-For complete licensing terms, see [LICENSE.md](LICENSE.md).
+You may use and share AGm free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
+
+AGm is provided **"as is"**, without warranty of any kind.
+
+---
+
+## Code Statistics
+
+Initial Release: May 2026 <br>
+Latest Update: November 2026 (v1.5.3.1)
+
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+
+---
+
+## Contributing
+
+AGm is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
 
 ---
 
 ## About
 
 **Developed by Avarwand Software**
-
-**Initial Release:** May 2026 <br> 
-**Latest Update:** November 2026 (v1.5.3.1)
-
-
 
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
