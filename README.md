@@ -4,6 +4,8 @@ Avarwand
 
 # Git manager
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.AGm?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.AGm)
+
 </div>
 
 **AGm** is a modern Windows GUI tool for managing many Git repositories at the same time. Tick the repositories you want, click one button, and AGm runs the operation on all of them, one after the other.
@@ -32,9 +34,16 @@ It lets you check, commit, and synchronise your projects quickly, without the co
 
 ## Installation
 
-Download the latest installer (MSI) from the [GitHub Releases](https://github.com/avarwand/AGm/releases) page and run it.
+The easiest way to install ANE is with WinGet:
+
+```powershell
+winget install Avarwand.AGm
+```
+
+Alternatively, download a release from the [GitHub Releases](https://github.com/avarwand/AGm/releases) page.
 
 If Git is not installed yet, AGm shows this at the bottom right of the main window together with a link to the Git for Windows download page.
+
 
 ## Good to Know
 
