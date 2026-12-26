@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1224 240" width="1224" height="240" style="max-width:100%;height:auto">
+<svg x="0" y="0" viewBox="0 0 606 240" width="606" height="240" style="max-width:100%;height:auto">
+<text text-anchor="start" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="15.0px" fill="#1d2330"><tspan x="12.0" y="12.0">Code lines per version</tspan></text>
+<polyline points="49.0,214.0 562.0,214.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="214.0">0</tspan></text>
+<polyline points="49.0,173.0 562.0,173.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="173.0">2,000</tspan></text>
+<polyline points="49.0,132.0 562.0,132.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="132.0">4,000</tspan></text>
+<polyline points="49.0,91.0 562.0,91.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="91.0">6,000</tspan></text>
+<polyline points="49.0,50.0 562.0,50.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="50.0">8,000</tspan></text>
+<polyline points="79.0,182.7 175.6,157.8 272.2,129.8 368.8,97.4 465.4,76.8 562.0,76.3" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="79.0" cy="182.7" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="79.0" y="228.0">1.1.32.4</tspan></text>
+<ellipse cx="175.6" cy="157.8" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="175.6" y="228.0">1.3.75.1</tspan></text>
+<ellipse cx="272.2" cy="129.8" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="272.2" y="228.0">1.4.25.90</tspan></text>
+<ellipse cx="368.8" cy="97.4" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="368.8" y="228.0">1.4.75.1</tspan></text>
+<ellipse cx="465.4" cy="76.8" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="465.4" y="228.0">1.5.2.1</tspan></text>
+<ellipse cx="562.0" cy="76.3" rx="4.0" ry="4.0" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="562.0" y="228.0">1.5.3.1</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="79.0" y="170.7">1,525</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="175.6" y="145.8">2,743</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="272.2" y="117.8">4,106</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="368.8" y="85.4">5,690</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="465.4" y="64.8">6,692</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="562.0" y="64.3">6,717</tspan></text>
+</svg>
+<svg x="618" y="0" viewBox="0 0 606 240" width="606" height="240" style="max-width:100%;height:auto">
+<text text-anchor="start" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="15.0px" fill="#1d2330"><tspan x="12.0" y="12.0">Complexity per version</tspan></text>
+<polyline points="49.0,214.0 562.0,214.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="214.0">0</tspan></text>
+<polyline points="49.0,159.3 562.0,159.3" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="159.3">1,000</tspan></text>
+<polyline points="49.0,104.7 562.0,104.7" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="104.7">2,000</tspan></text>
+<polyline points="49.0,50.0 562.0,50.0" fill="none" stroke="#e3e6eb" stroke-width="1" stroke-linejoin="round"/>
+<text text-anchor="end" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="43.0" y="50.0">3,000</tspan></text>
+<polyline points="79.0,190.9 175.6,175.5 272.2,156.5 368.8,124.1 465.4,104.3 562.0,103.8" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="79.0" cy="190.9" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="79.0" y="228.0">1.1.32.4</tspan></text>
+<ellipse cx="175.6" cy="175.5" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="175.6" y="228.0">1.3.75.1</tspan></text>
+<ellipse cx="272.2" cy="156.5" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="272.2" y="228.0">1.4.25.90</tspan></text>
+<ellipse cx="368.8" cy="124.1" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="368.8" y="228.0">1.4.75.1</tspan></text>
+<ellipse cx="465.4" cy="104.3" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="465.4" y="228.0">1.5.2.1</tspan></text>
+<ellipse cx="562.0" cy="103.8" rx="4.0" ry="4.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#5f6b7a"><tspan x="562.0" y="228.0">1.5.3.1</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="79.0" y="178.9">422</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="175.6" y="163.5">705</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="272.2" y="144.5">1,051</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="368.8" y="112.1">1,645</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="465.4" y="92.3">2,007</tspan></text>
+<text text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Segoe UI, Arial, sans-serif" font-size="13.3px" fill="#1d2330"><tspan x="562.0" y="91.8">2,015</tspan></text>
+</svg>
+</svg>
